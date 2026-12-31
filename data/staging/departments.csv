@@ -1,0 +1,6 @@
+department_id,department_name,batch_id
+DEP01,Cardiology,B001
+DEP02,Neurology,B001
+DEP03,Orthopedics,B001
+DEP04,Pediatrics,B002
+DEP05,General,B002
