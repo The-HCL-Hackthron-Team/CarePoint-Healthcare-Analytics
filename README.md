@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CarePoint – Healthcare Data Engineering & Analytics Platform
 
 ## 1. Project Overview
@@ -193,3 +194,7 @@ Initial validation results: 600 valid records and 0 rejected records.
 CarePoint demonstrates an end-to-end healthcare data processing workflow, from synthetic data generation and ingestion to warehouse consolidation, analytics and dashboard visualization.
 
 **Note:** This project uses synthetic data and is intended for educational and demonstration purposes.
+=======
+# CarePoint-Healthcare-Analytics
+Healthcare Data Engineering and Analytics Platform using Python, Pandas and Streamlit.  
+>>>>>>> origin/main
